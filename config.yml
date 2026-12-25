@@ -1,0 +1,21 @@
+# Settings for the programme desk.
+programmes: data/programmes       # made-up example programmes, replace with your own files
+today: 2027-01-15                 # the day the reports are written for
+calendar:
+  week: "1111110"                 # Monday to Sunday, 1 = working day
+  holidays: [2027-01-26]
+
+warning:                          # expected delay as a share of the planned length
+  amber: 0.02                     # the study shows a slip this small is already a warning
+  red: 0.05
+
+follow_up:
+  a_week: 8                       # how many tasks to chase
+  escalate_after: 5               # working days an action may be overdue before it goes to the manager
+
+study:
+  late_by: 0.05                   # a project counts as late when it ends more than 5% over its plan
+  usual_limit: 0.05
+  limits: [0.0, 0.01, 0.02, 0.03, 0.05, 0.10, 0.20]
+  follow_ups: 5
+  seed: 7
