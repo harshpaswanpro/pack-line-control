@@ -1,0 +1,13 @@
+programme,document,what,amount_inr,planned,received,task
+Kite,PO,Development order from customer,1800000,2026-10-05,2026-10-05,
+Kite,Payment,40% when A-samples are accepted,720000,,2026-12-24,11
+Kite,Payment,60% at pilot sign-off,1080000,,,16
+Ferry,PO,Development order from customer,2400000,2026-11-18,2026-11-20,
+Ferry,Payment,50% when A-samples are dispatched,1200000,,,10
+Ferry,Payment,50% at pilot sign-off,1200000,,,16
+Loom,Quotation,Tooling cost for second enclosure size,650000,2027-01-12,,
+Loom,Payment,30% when A-samples are dispatched,900000,,,10
+Comet,PO,Development order from customer,1500000,2026-11-05,2026-11-04,
+Comet,Payment,50% when A-samples are accepted,750000,,,11
+Bison,Quotation,Development cost and timeline,3200000,2027-01-08,2027-01-08,
+Bison,PO,Development order from customer,3200000,2027-01-22,,

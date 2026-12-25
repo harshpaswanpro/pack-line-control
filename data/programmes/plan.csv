@@ -1,0 +1,81 @@
+programme,task,name,stage,team,start,finish,needs,started,done,days_left,part_done
+Kite,1,Freeze requirements with customer,Design,Programme,2026-09-30,2026-10-05,,2026-09-30,2026-10-05,,1
+Kite,2,Choose cells and BMS layout,Design,Hardware,2026-10-06,2026-10-16,1FS,2026-10-06,2026-10-16,,1
+Kite,3,Draw circuit and PCB,Design,Hardware,2026-10-17,2026-11-03,2FS,2026-10-17,2026-11-03,,1
+Kite,4,Design enclosure and cooling,Design,Mechanical,2026-10-17,2026-11-06,2FS,2026-10-17,2026-11-07,,1
+Kite,5,Write cell monitoring firmware,Design,Firmware,2026-10-17,2026-11-09,2FS,2026-10-17,2026-11-09,,1
+Kite,6,Order and receive PCBs,Prototype,Procurement,2026-11-04,2026-11-20,3FS,2026-11-04,2026-11-23,,1
+Kite,7,Order and receive enclosures,Prototype,Procurement,2026-11-07,2026-11-25,4FS,2026-11-09,2026-11-26,,1
+Kite,8,Build 10 A-sample packs,Prototype,Manufacturing,2026-11-26,2026-12-02,5FS; 6FS; 7FS,2026-11-27,2026-12-04,,1
+Kite,9,Bench test A-samples,Prototype,Quality,2026-12-03,2026-12-11,8FS,2026-12-05,2026-12-14,,1
+Kite,10,Dispatch A-samples,Sample,Supply chain,2026-12-12,2026-12-14,9FS,2026-12-15,2026-12-16,,1
+Kite,11,Get customer feedback,Sample,Customer,2026-12-15,2026-12-25,10FS,2026-12-17,2026-12-31,,1
+Kite,12,Make B-sample changes,Sample,Hardware,2026-12-26,2027-01-08,11FS,2027-01-01,,1,0.95
+Kite,13,Pass battery safety test,Sample,Quality,2027-01-09,2027-01-27,12FS,,,,0
+Kite,14,Set up pilot line,Pilot,Manufacturing,2027-01-09,2027-01-25,12FS,,,,0
+Kite,15,Build 100 pilot packs,Pilot,Manufacturing,2027-01-28,2027-02-05,13FS; 14FS,,,,0
+Kite,16,Dispatch pilot packs and get sign-off,Pilot,Programme,2027-02-06,2027-02-10,15FS,,,,0
+Ferry,1,Freeze requirements with customer,Design,Programme,2026-11-16,2026-11-20,,2026-11-16,2026-11-20,,1
+Ferry,2,Choose cells and BMS layout,Design,Hardware,2026-11-21,2026-12-02,1FS,2026-11-21,2026-12-02,,1
+Ferry,3,Draw circuit and PCB,Design,Hardware,2026-12-03,2026-12-19,2FS,2026-12-03,2026-12-22,,1
+Ferry,4,Design enclosure and cooling,Design,Mechanical,2026-12-03,2026-12-23,2FS,2026-12-03,2026-12-23,,1
+Ferry,5,Write cell monitoring firmware,Design,Firmware,2026-12-03,2026-12-25,2FS,2026-12-03,2026-12-25,,1
+Ferry,6,Order and receive PCBs,Prototype,Procurement,2026-12-21,2027-01-06,3FS,2026-12-23,2027-01-13,,1
+Ferry,7,Order and receive enclosures,Prototype,Procurement,2026-12-24,2027-01-11,4FS,2026-12-24,,7,0.74
+Ferry,8,Build 10 A-sample packs,Prototype,Manufacturing,2027-01-12,2027-01-18,5FS; 6FS; 7FS,,,,0
+Ferry,9,Bench test A-samples,Prototype,Quality,2027-01-19,2027-01-28,8FS,,,,0
+Ferry,10,Dispatch A-samples,Sample,Supply chain,2027-01-29,2027-01-30,9FS,,,,0
+Ferry,11,Get customer feedback,Sample,Customer,2027-02-01,2027-02-11,10FS,,,,0
+Ferry,12,Make B-sample changes,Sample,Hardware,2027-02-12,2027-02-25,11FS,,,,0
+Ferry,13,Pass battery safety test,Sample,Quality,2027-02-26,2027-03-15,12FS,,,,0
+Ferry,14,Set up pilot line,Pilot,Manufacturing,2027-02-26,2027-03-13,12FS,,,,0
+Ferry,15,Build 100 pilot packs,Pilot,Manufacturing,2027-03-16,2027-03-24,13FS; 14FS,,,,0
+Ferry,16,Dispatch pilot packs and get sign-off,Pilot,Programme,2027-03-25,2027-03-29,15FS,,,,0
+Loom,1,Freeze requirements with customer,Design,Programme,2026-12-03,2026-12-08,,2026-12-03,2026-12-08,,1
+Loom,2,Choose cells and BMS layout,Design,Hardware,2026-12-09,2026-12-19,1FS,2026-12-09,2026-12-21,,1
+Loom,3,Draw circuit and PCB,Design,Hardware,2026-12-21,2027-01-06,2FS,2026-12-22,2027-01-06,,1
+Loom,4,Design enclosure and cooling,Design,Mechanical,2026-12-21,2027-01-09,2FS,2026-12-22,2027-01-13,,1
+Loom,5,Write cell monitoring firmware,Design,Firmware,2026-12-21,2027-01-12,2FS,2026-12-22,2027-01-13,,1
+Loom,6,Order and receive PCBs,Prototype,Procurement,2027-01-07,2027-01-23,3FS,2027-01-07,,7,0.53
+Loom,7,Order and receive enclosures,Prototype,Procurement,2027-01-11,2027-01-29,4FS,2027-01-14,,14,0.12
+Loom,8,Build 10 A-sample packs,Prototype,Manufacturing,2027-01-30,2027-02-05,5FS; 6FS; 7FS,,,,0
+Loom,9,Bench test A-samples,Prototype,Quality,2027-02-06,2027-02-15,8FS,,,,0
+Loom,10,Dispatch A-samples,Sample,Supply chain,2027-02-16,2027-02-17,9FS,,,,0
+Loom,11,Get customer feedback,Sample,Customer,2027-02-18,2027-03-01,10FS,,,,0
+Loom,12,Make B-sample changes,Sample,Hardware,2027-03-02,2027-03-15,11FS,,,,0
+Loom,13,Pass battery safety test,Sample,Quality,2027-03-16,2027-04-01,12FS,,,,0
+Loom,14,Set up pilot line,Pilot,Manufacturing,2027-03-16,2027-03-31,12FS,,,,0
+Loom,15,Build 100 pilot packs,Pilot,Manufacturing,2027-04-02,2027-04-10,13FS; 14FS,,,,0
+Loom,16,Dispatch pilot packs and get sign-off,Pilot,Programme,2027-04-12,2027-04-15,15FS,,,,0
+Comet,1,Freeze requirements with customer,Design,Programme,2026-10-30,2026-11-04,,2026-10-30,2026-11-04,,1
+Comet,2,Choose cells and BMS layout,Design,Hardware,2026-11-05,2026-11-16,1FS,2026-11-05,2026-11-16,,1
+Comet,3,Draw circuit and PCB,Design,Hardware,2026-11-17,2026-12-03,2FS,2026-11-17,2026-12-03,,1
+Comet,4,Design enclosure and cooling,Design,Mechanical,2026-11-17,2026-12-07,2FS,2026-11-17,2026-12-07,,1
+Comet,5,Write cell monitoring firmware,Design,Firmware,2026-11-17,2026-12-09,2FS,2026-11-17,2026-12-08,,1
+Comet,6,Order and receive PCBs,Prototype,Procurement,2026-12-04,2026-12-21,3FS,2026-12-04,2026-12-21,,1
+Comet,7,Order and receive enclosures,Prototype,Procurement,2026-12-08,2026-12-25,4FS,2026-12-08,2026-12-24,,1
+Comet,8,Build 10 A-sample packs,Prototype,Manufacturing,2026-12-26,2027-01-01,5FS; 6FS; 7FS,2026-12-25,2026-12-31,,1
+Comet,9,Bench test A-samples,Prototype,Quality,2027-01-02,2027-01-11,8FS,2027-01-01,2027-01-09,,1
+Comet,10,Dispatch A-samples,Sample,Supply chain,2027-01-12,2027-01-13,9FS,2027-01-11,2027-01-12,,1
+Comet,11,Get customer feedback,Sample,Customer,2027-01-14,2027-01-25,10FS,2027-01-13,,7,0.3
+Comet,12,Make B-sample changes,Sample,Hardware,2027-01-27,2027-02-09,11FS,,,,0
+Comet,13,Pass battery safety test,Sample,Quality,2027-02-10,2027-02-26,12FS,,,,0
+Comet,14,Set up pilot line,Pilot,Manufacturing,2027-02-10,2027-02-25,12FS,,,,0
+Comet,15,Build 100 pilot packs,Pilot,Manufacturing,2027-02-27,2027-03-08,13FS; 14FS,,,,0
+Comet,16,Dispatch pilot packs and get sign-off,Pilot,Programme,2027-03-09,2027-03-12,15FS,,,,0
+Bison,1,Freeze requirements with customer,Design,Programme,2026-12-28,2027-01-01,,2026-12-28,2027-01-02,,1
+Bison,2,Choose cells and BMS layout,Design,Hardware,2027-01-02,2027-01-13,1FS,2027-01-04,2027-01-14,,1
+Bison,3,Draw circuit and PCB,Design,Hardware,2027-01-14,2027-02-01,2FS,2027-01-15,,14,0.07
+Bison,4,Design enclosure and cooling,Design,Mechanical,2027-01-14,2027-02-04,2FS,2027-01-15,,17,0.06
+Bison,5,Write cell monitoring firmware,Design,Firmware,2027-01-14,2027-02-06,2FS,2027-01-15,,19,0.05
+Bison,6,Order and receive PCBs,Prototype,Procurement,2027-02-02,2027-02-18,3FS,,,,0
+Bison,7,Order and receive enclosures,Prototype,Procurement,2027-02-05,2027-02-23,4FS,,,,0
+Bison,8,Build 10 A-sample packs,Prototype,Manufacturing,2027-02-24,2027-03-02,5FS; 6FS; 7FS,,,,0
+Bison,9,Bench test A-samples,Prototype,Quality,2027-03-03,2027-03-11,8FS,,,,0
+Bison,10,Dispatch A-samples,Sample,Supply chain,2027-03-12,2027-03-13,9FS,,,,0
+Bison,11,Get customer feedback,Sample,Customer,2027-03-15,2027-03-25,10FS,,,,0
+Bison,12,Make B-sample changes,Sample,Hardware,2027-03-26,2027-04-08,11FS,,,,0
+Bison,13,Pass battery safety test,Sample,Quality,2027-04-09,2027-04-26,12FS,,,,0
+Bison,14,Set up pilot line,Pilot,Manufacturing,2027-04-09,2027-04-24,12FS,,,,0
+Bison,15,Build 100 pilot packs,Pilot,Manufacturing,2027-04-27,2027-05-05,13FS; 14FS,,,,0
+Bison,16,Dispatch pilot packs and get sign-off,Pilot,Programme,2027-05-06,2027-05-10,15FS,,,,0

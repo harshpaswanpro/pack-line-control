@@ -1,0 +1,11 @@
+id,programme,raised,meeting,action,owner,due,closed,task,customer_waiting
+A01,Ferry,2026-12-29,Weekly review,"Get a new delivery date for enclosures from the supplier, in writing",Procurement,2027-01-04,,7,yes
+A02,Ferry,2027-01-05,Customer call,Send revised A-sample date to Customer B,Programme,2027-01-08,,10,yes
+A03,Kite,2027-01-07,Customer call,Share safety test schedule and lab booking,Quality,2027-01-13,,13,yes
+A04,Loom,2027-01-06,Design review,Close cooling plate drawing comments,Mechanical,2027-01-12,,4,no
+A05,Loom,2027-01-06,Design review,Confirm connector part number with supplier,Procurement,2027-01-18,,7,no
+A06,Comet,2027-01-08,Weekly review,Book bench tester for A-samples,Quality,2027-01-14,2027-01-13,9,no
+A07,Comet,2027-01-08,Customer call,Send A-sample packing list and test report format,Supply chain,2027-01-20,,10,yes
+A08,Bison,2026-12-30,Kick-off,Get signed requirement sheet from Customer E,Programme,2027-01-06,,1,yes
+A09,Bison,2027-01-11,Kick-off,Collect three quotations for cells,Procurement,2027-01-22,,2,no
+A10,Kite,2027-01-07,Weekly review,List pilot line fixtures still to be ordered,Manufacturing,2027-01-19,,14,no
