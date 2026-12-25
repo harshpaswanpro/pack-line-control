@@ -1,0 +1,238 @@
+{
+ "projects": 116,
+ "reviews": 1255,
+ "sectors": {
+  "Construction": 81,
+  "IT": 19,
+  "Engineering": 10,
+  "Event management": 3,
+  "Mobility": 2,
+  "Education": 1
+ },
+ "late_by": 0.05,
+ "limit": 0.02,
+ "usual_limit": 0.05,
+ "ended_late": 0.629,
+ "ended_well_late": 0.491,
+ "early": {
+  "reviews": 646,
+  "projects": 113
+ },
+ "limits": {
+  "0.0": {
+   "found": 0.715,
+   "false_alarm": 0.514,
+   "right": 0.569
+  },
+  "0.01": {
+   "found": 0.61,
+   "false_alarm": 0.379,
+   "right": 0.604
+  },
+  "0.02": {
+   "found": 0.604,
+   "false_alarm": 0.211,
+   "right": 0.731
+  },
+  "0.03": {
+   "found": 0.502,
+   "false_alarm": 0.202,
+   "right": 0.702
+  },
+  "0.05": {
+   "found": 0.369,
+   "false_alarm": 0.191,
+   "right": 0.647
+  },
+  "0.1": {
+   "found": 0.224,
+   "false_alarm": 0.133,
+   "right": 0.615
+  },
+  "0.2": {
+   "found": 0.117,
+   "false_alarm": 0.095,
+   "right": 0.539
+  }
+ },
+ "limits_second_half": {
+  "0.02": {
+   "found": 0.892,
+   "false_alarm": 0.253,
+   "right": 0.773
+  },
+  "0.05": {
+   "found": 0.814,
+   "false_alarm": 0.185,
+   "right": 0.81
+  }
+ },
+ "extra_found": [
+  0.139,
+  0.348
+ ],
+ "extra_false": [
+  0.002,
+  0.043
+ ],
+ "held_out": {
+  "most_chosen": 0.02,
+  "times_chosen": 0.99,
+  "found": 0.6,
+  "false_alarm": 0.211,
+  "usual_found": 0.369,
+  "usual_false_alarm": 0.191,
+  "better_in": 1.0
+ },
+ "slips": [
+  {
+   "over": -9.0,
+   "up_to": 0.02,
+   "reviews": 355,
+   "projects": 77,
+   "ended_late": 0.364,
+   "median_end": 0.001
+  },
+  {
+   "over": 0.02,
+   "up_to": 0.05,
+   "reviews": 74,
+   "projects": 24,
+   "ended_late": 0.792,
+   "median_end": 0.119
+  },
+  {
+   "over": 0.05,
+   "up_to": 0.1,
+   "reviews": 80,
+   "projects": 27,
+   "ended_late": 0.778,
+   "median_end": 0.144
+  },
+  {
+   "over": 0.1,
+   "up_to": 0.2,
+   "reviews": 84,
+   "projects": 20,
+   "ended_late": 0.7,
+   "median_end": 0.144
+  },
+  {
+   "over": 0.2,
+   "up_to": 99.0,
+   "reviews": 53,
+   "projects": 20,
+   "ended_late": 0.55,
+   "median_end": 0.088
+  }
+ ],
+ "methods": {
+  "roll": {
+   "ranking": 0.649,
+   "found": 0.369,
+   "false_alarm": 0.191,
+   "right": 0.647
+  },
+  "slip": {
+   "ranking": 0.652,
+   "found": 0.497,
+   "false_alarm": 0.298,
+   "right": 0.612
+  },
+  "pace": {
+   "ranking": 0.654,
+   "found": 0.787,
+   "false_alarm": 0.413,
+   "right": 0.644
+  }
+ },
+ "follow_ups": {
+  "k": 5,
+  "reviews": 871,
+  "projects": 112,
+  "late": {
+   "roll": 0.512,
+   "due": 0.464,
+   "waiting": 0.449,
+   "random": 0.486
+  },
+  "gap": [
+   0.021,
+   0.076
+  ]
+ },
+ "quiz": [
+  {
+   "time": 0.7,
+   "done": 0.32,
+   "slip": 0.474,
+   "end": 0.09
+  },
+  {
+   "time": 0.36,
+   "done": 0.26,
+   "slip": 0.01,
+   "end": 0.0
+  },
+  {
+   "time": 0.46,
+   "done": 0.36,
+   "slip": 0.048,
+   "end": 0.11
+  },
+  {
+   "time": 0.61,
+   "done": 0.39,
+   "slip": 0.169,
+   "end": 0.22
+  },
+  {
+   "time": 0.33,
+   "done": 0.4,
+   "slip": 0.0,
+   "end": 0.0
+  },
+  {
+   "time": 0.21,
+   "done": 0.43,
+   "slip": 0.0,
+   "end": 0.0
+  },
+  {
+   "time": 0.39,
+   "done": 0.22,
+   "slip": 0.26,
+   "end": 0.05
+  },
+  {
+   "time": 0.27,
+   "done": 0.29,
+   "slip": 0.3,
+   "end": 0.37
+  },
+  {
+   "time": 0.4,
+   "done": 0.32,
+   "slip": 0.011,
+   "end": 0.0
+  },
+  {
+   "time": 0.29,
+   "done": 0.35,
+   "slip": 0.0,
+   "end": 0.39
+  },
+  {
+   "time": 0.37,
+   "done": 0.21,
+   "slip": 0.0,
+   "end": -0.11
+  },
+  {
+   "time": 0.51,
+   "done": 0.44,
+   "slip": 0.033,
+   "end": 0.08
+  }
+ ]
+}
