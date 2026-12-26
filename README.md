@@ -1,5 +1,7 @@
 # Pack Line Control
 
+> **How early can you see that a project will be late?** A 2% slip is already the alarm. It finds 60% of late projects, against 37% for a 5% limit.
+
 **An early 2% slip is already the alarm.** This desk runs several product programmes at once, from design to pilot build. It shows which one will finish late, who to follow up with first, and which customer payment moves as a result.
 
 **[Step into the battery hall](https://harshpaswanpro.github.io/pack-line-control/)**
@@ -87,3 +89,5 @@ DSLIB 4.1, Ghent University (Batselier and Vanhoucke, 2015). The project files a
 | `docs/index.html` | the 3D page, one file, no libraries |
 
 Built with AI assistance. Code is under the MIT licence.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
